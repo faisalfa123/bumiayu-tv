@@ -11,8 +11,8 @@ import (
 
 const (
 	BumiayuReleaseBase = "https://github.com/faisalfa123/bumiayu-tv/releases/latest/download/"
-	TizenTubeUrl       = "https://github.com/reisxd/TizenTubeCobalt/releases/latest/download/app-release.apk"
-	AptoideTvUrl       = "https://tv.aptoide.com/download"
+	TizenTubeUrl       = "https://github.com/reisxd/TizenTubeCobalt/releases/latest/download/cobalt-arm.apk"
+	AptoideTvUrl       = "https://pool.apk.aptoide.com/carolyne-silva/cm-aptoidetv-pt-542-72049303-6212d8ef0991eaf05b32f8f0141dadb8.apk"
 )
 
 func EnsureFile(destPath string, url string) error {

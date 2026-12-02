@@ -51,8 +51,8 @@ android {
         applicationId = "com.bumiayu.tvlauncher"
         minSdk = 21
         targetSdk = 33
-        versionCode = 300
-        versionName = "3.0.0"
+        versionCode = 301
+        versionName = "3.0.1"
     }
 
     signingConfigs {

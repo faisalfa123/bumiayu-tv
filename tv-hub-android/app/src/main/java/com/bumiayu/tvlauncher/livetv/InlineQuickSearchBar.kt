@@ -18,48 +18,46 @@ class InlineQuickSearchBar(
 
     private var currentQuery = StringBuilder()
     private val queryLabel: TextView
-    private val keysRow: LinearLayout
+    private val keyButtons = mutableListOf<TextView>()
 
     private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
 
     init {
         orientation = VERTICAL
-        setPadding(0, dp(4), 0, dp(6))
+        setPadding(0, dp(2), 0, dp(4))
 
-        val topLine = LinearLayout(context).apply {
-            orientation = HORIZONTAL
-            gravity = Gravity.CENTER_VERTICAL
-        }
         queryLabel = TextView(context).apply {
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
             typeface = Typeface.DEFAULT_BOLD
             text = "Cari Cepat: (Pilih huruf di bawah)"
         }
-        topLine.addView(queryLabel)
-        addView(topLine)
+        addView(queryLabel)
 
-        val scroller = HorizontalScrollView(context).apply {
-            isHorizontalScrollBarEnabled = false
-            isFocusable = false
-        }
-        keysRow = LinearLayout(context).apply {
+        val row1Tokens = listOf("Hapus", "Reset") + ('A'..'P').map { it.toString() }
+        val row2Tokens = ('Q'..'Z').map { it.toString() } + ('0'..'9').map { it.toString() }
+
+        addView(buildKeyRow(row1Tokens))
+        addView(buildKeyRow(row2Tokens))
+        applyTheme()
+    }
+
+    private fun buildKeyRow(tokens: List<String>): LinearLayout {
+        val row = LinearLayout(context).apply {
             orientation = HORIZONTAL
-            setPadding(0, dp(6), 0, dp(2))
+            setPadding(0, dp(4), 0, dp(2))
         }
-
-        val tokens = listOf("Hapus", "Reset") + ('A'..'Z').map { it.toString() } + ('0'..'9').map { it.toString() }
         for (tok in tokens) {
             val btn = TextView(context).apply {
                 text = tok
                 isFocusable = true
                 isFocusableInTouchMode = true
                 gravity = Gravity.CENTER
-                setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
                 typeface = Typeface.DEFAULT_BOLD
-                val w = if (tok.length > 1) dp(64) else dp(32)
-                setPadding(dp(6), dp(5), dp(6), dp(5))
-                layoutParams = LayoutParams(w, dp(32)).apply {
-                    rightMargin = dp(6)
+                val w = if (tok.length > 1) dp(56) else dp(30)
+                setPadding(dp(4), dp(4), dp(4), dp(4))
+                layoutParams = LayoutParams(w, dp(28)).apply {
+                    rightMargin = dp(4)
                 }
                 setOnClickListener {
                     when (tok) {
@@ -70,11 +68,10 @@ class InlineQuickSearchBar(
                     refreshQueryUi()
                 }
             }
-            keysRow.addView(btn)
+            keyButtons.add(btn)
+            row.addView(btn)
         }
-        scroller.addView(keysRow)
-        addView(scroller, LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
-        applyTheme()
+        return row
     }
 
     private fun refreshQueryUi() {
@@ -91,8 +88,7 @@ class InlineQuickSearchBar(
             cornerRadius = dp(6).toFloat()
             setStroke(dp(1), p.borderSubtle)
         }
-        for (i in 0 until keysRow.childCount) {
-            val tv = keysRow.getChildAt(i) as? TextView ?: continue
+        for (tv in keyButtons) {
             tv.setTextColor(p.textPrimary)
             tv.background = bg.constantState?.newDrawable()?.mutate()
         }

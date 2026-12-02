@@ -9,6 +9,13 @@ The versioning format follows our project SOP defined in `VERSIONING_RULES.md`:
 
 ---
 
+## [3.0.1] - 2026-12-03
+
+### Perbaikan Utama
+- **Anti-Overlap & Anti-Offside UI:** Transisi tab (`Beranda`, `Live TV`, `Aplikasi`, `Panduan`) kini menukar satu panel aktif penuh berlatar solid sehingga tampilan Beranda dan Live TV tidak lagi bertumpuk saat membuka `Semua Live TV`; baris pencarian cepat `A-Z` ditata 2 baris agar muat utuh di layar TV 720p tanpa terpotong di kanan; label tab header tampil penuh.
+- **Tombol Remote `MI` & `Mic`:** Penanganan tombol `MI` dan `Mic` ditambahkan langsung di `MainActivity` dan `PlayerActivity` (dengan fallback `TYPE_APPLICATION` untuk laci `MI` tanpa bergantung pada izin overlay) serta intent `ASSIST` / `VOICE_COMMAND` pada `YouTubeVoiceBridgeActivity`.
+- **Auto-Download & Install `Store TV` (Aptoide TV) & `YouTube` (TizenTube):** Jika `Aptoide TV` (`cm.aptoidetv.pt` / `cm.aptoide.pt.tv`) atau `TizenTube Cobalt` belum terpasang di TV, memilih kartu di Beranda langsung mengunduh APK resmi dan membuka pemasang otomatis.
+
 ## [3.0.0] - 2026-12-03
 
 ### Perombakan Arsitektur Total (Next-Gen Native Edition)
@@ -43,6 +50,13 @@ The versioning format follows our project SOP defined in `VERSIONING_RULES.md`:
 
 ---
 
+## [3.0.1] - 2026-12-03
+
+### Perbaikan Utama
+- **Anti-Overlap & Anti-Offside UI:** Transisi tab (`Beranda`, `Live TV`, `Aplikasi`, `Panduan`) kini menukar satu panel aktif penuh berlatar solid sehingga tampilan Beranda dan Live TV tidak lagi bertumpuk saat membuka `Semua Live TV`; baris pencarian cepat `A-Z` ditata 2 baris agar muat utuh di layar TV 720p tanpa terpotong di kanan; label tab header tampil penuh.
+- **Tombol Remote `MI` & `Mic`:** Penanganan tombol `MI` dan `Mic` ditambahkan langsung di `MainActivity` dan `PlayerActivity` (dengan fallback `TYPE_APPLICATION` untuk laci `MI` tanpa bergantung pada izin overlay) serta intent `ASSIST` / `VOICE_COMMAND` pada `YouTubeVoiceBridgeActivity`.
+- **Auto-Download & Install `Store TV` (Aptoide TV) & `YouTube` (TizenTube):** Jika `Aptoide TV` (`cm.aptoidetv.pt` / `cm.aptoide.pt.tv`) atau `TizenTube Cobalt` belum terpasang di TV, memilih kartu di Beranda langsung mengunduh APK resmi dan membuka pemasang otomatis.
+
 ## [2.0.4 Nightly Dev] - 2026-11-24
 
 ### 🚀 Fitur Baru & Peningkatan Sub-Tab M3U Global
@@ -66,6 +80,13 @@ The versioning format follows our project SOP defined in `VERSIONING_RULES.md`:
 - **Dokumentasi Visual README.md:** Menambahkan galeri tangkapan layar live dari Mi TV ke repositori GitHub.
 
 ---
+
+## [3.0.1] - 2026-12-03
+
+### Perbaikan Utama
+- **Anti-Overlap & Anti-Offside UI:** Transisi tab (`Beranda`, `Live TV`, `Aplikasi`, `Panduan`) kini menukar satu panel aktif penuh berlatar solid sehingga tampilan Beranda dan Live TV tidak lagi bertumpuk saat membuka `Semua Live TV`; baris pencarian cepat `A-Z` ditata 2 baris agar muat utuh di layar TV 720p tanpa terpotong di kanan; label tab header tampil penuh.
+- **Tombol Remote `MI` & `Mic`:** Penanganan tombol `MI` dan `Mic` ditambahkan langsung di `MainActivity` dan `PlayerActivity` (dengan fallback `TYPE_APPLICATION` untuk laci `MI` tanpa bergantung pada izin overlay) serta intent `ASSIST` / `VOICE_COMMAND` pada `YouTubeVoiceBridgeActivity`.
+- **Auto-Download & Install `Store TV` (Aptoide TV) & `YouTube` (TizenTube):** Jika `Aptoide TV` (`cm.aptoidetv.pt` / `cm.aptoide.pt.tv`) atau `TizenTube Cobalt` belum terpasang di TV, memilih kartu di Beranda langsung mengunduh APK resmi dan membuka pemasang otomatis.
 
 ## [2.0.1 Nightly Dev] - 2026-11-23
 
@@ -109,6 +130,13 @@ The versioning format follows our project SOP defined in `VERSIONING_RULES.md`:
 
 ---
 
+## [3.0.1] - 2026-12-03
+
+### Perbaikan Utama
+- **Anti-Overlap & Anti-Offside UI:** Transisi tab (`Beranda`, `Live TV`, `Aplikasi`, `Panduan`) kini menukar satu panel aktif penuh berlatar solid sehingga tampilan Beranda dan Live TV tidak lagi bertumpuk saat membuka `Semua Live TV`; baris pencarian cepat `A-Z` ditata 2 baris agar muat utuh di layar TV 720p tanpa terpotong di kanan; label tab header tampil penuh.
+- **Tombol Remote `MI` & `Mic`:** Penanganan tombol `MI` dan `Mic` ditambahkan langsung di `MainActivity` dan `PlayerActivity` (dengan fallback `TYPE_APPLICATION` untuk laci `MI` tanpa bergantung pada izin overlay) serta intent `ASSIST` / `VOICE_COMMAND` pada `YouTubeVoiceBridgeActivity`.
+- **Auto-Download & Install `Store TV` (Aptoide TV) & `YouTube` (TizenTube):** Jika `Aptoide TV` (`cm.aptoidetv.pt` / `cm.aptoide.pt.tv`) atau `TizenTube Cobalt` belum terpasang di TV, memilih kartu di Beranda langsung mengunduh APK resmi dan membuka pemasang otomatis.
+
 ## [2.0.0] - 2026-11-23 [STABLE RELEASE]
 
 ### 🚀 Tonggak Rilis Stabil Fondasi Sistem
@@ -119,6 +147,13 @@ The versioning format follows our project SOP defined in `VERSIONING_RULES.md`:
 - Pengaturan cepat Android TV (Wi-Fi, Bluetooth, Kelola Aplikasi, Setelan Perangkat).
 
 ---
+
+## [3.0.1] - 2026-12-03
+
+### Perbaikan Utama
+- **Anti-Overlap & Anti-Offside UI:** Transisi tab (`Beranda`, `Live TV`, `Aplikasi`, `Panduan`) kini menukar satu panel aktif penuh berlatar solid sehingga tampilan Beranda dan Live TV tidak lagi bertumpuk saat membuka `Semua Live TV`; baris pencarian cepat `A-Z` ditata 2 baris agar muat utuh di layar TV 720p tanpa terpotong di kanan; label tab header tampil penuh.
+- **Tombol Remote `MI` & `Mic`:** Penanganan tombol `MI` dan `Mic` ditambahkan langsung di `MainActivity` dan `PlayerActivity` (dengan fallback `TYPE_APPLICATION` untuk laci `MI` tanpa bergantung pada izin overlay) serta intent `ASSIST` / `VOICE_COMMAND` pada `YouTubeVoiceBridgeActivity`.
+- **Auto-Download & Install `Store TV` (Aptoide TV) & `YouTube` (TizenTube):** Jika `Aptoide TV` (`cm.aptoidetv.pt` / `cm.aptoide.pt.tv`) atau `TizenTube Cobalt` belum terpasang di TV, memilih kartu di Beranda langsung mengunduh APK resmi dan membuka pemasang otomatis.
 
 ## [1.0.0] - 2026-11-22
 - Rilis inisial debloat dan antarmuka web TV hub awal.

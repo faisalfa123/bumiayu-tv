@@ -33,6 +33,12 @@ class SlidingFocusFrameView(context: Context) : View(context) {
         setLayerType(LAYER_TYPE_HARDWARE, null)
     }
 
+    fun clearFocusFrame() {
+        animator?.cancel()
+        hasInitialized = false
+        visibility = GONE
+    }
+
     fun updateThemeColor() {
         borderPaint.color = ThemeManager.current().focusRing
         invalidate()

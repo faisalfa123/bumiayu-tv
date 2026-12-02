@@ -22,6 +22,7 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
+import com.bumiayu.tvlauncher.apps.AppAutoInstaller
 import com.bumiayu.tvlauncher.apps.AppGalleryController
 import com.bumiayu.tvlauncher.apps.AppGalleryPolicy
 import com.bumiayu.tvlauncher.core.NativeCore
@@ -31,10 +32,13 @@ import com.bumiayu.tvlauncher.livetv.LaunchAction
 import com.bumiayu.tvlauncher.livetv.LiveTvViewController
 import com.bumiayu.tvlauncher.model.Channel
 import com.bumiayu.tvlauncher.model.SignalStatus
+import com.bumiayu.tvlauncher.overlay.MiSideDrawerController
+import com.bumiayu.tvlauncher.overlay.ScreenFilterOverlay
 import com.bumiayu.tvlauncher.player.PlayerActivity
 import com.bumiayu.tvlauncher.security.RamGuardian
 import com.bumiayu.tvlauncher.theme.ThemeManager
 import com.bumiayu.tvlauncher.vault.StealthVaultDialog
+import com.bumiayu.tvlauncher.voice.YouTubeVoiceBridgeActivity
 import com.bumiayu.tvlauncher.ui.BrandIconType
 import com.bumiayu.tvlauncher.ui.BrandLogoView
 import com.bumiayu.tvlauncher.ui.HeaderStatusController
@@ -232,11 +236,6 @@ class MainActivity : Activity() {
         liveTvController = LiveTvViewController(this, rootFrame, focusOverlay) { crumb ->
             updateBreadcrumb(crumb)
         }
-        liveTvController.rootContainer.visibility = View.GONE
-        contentArea.addView(liveTvController.rootContainer, FrameLayout.LayoutParams(
-            ViewGroup.LayoutParams.MATCH_PARENT,
-            ViewGroup.LayoutParams.MATCH_PARENT
-        ))
 
         appGalleryController = AppGalleryController(
             context = this,
@@ -246,11 +245,6 @@ class MainActivity : Activity() {
             onPinnedChanged = { refreshPinnedAppsShelf() },
             onM3uImported = { liveTvController.renderCurrentSubfilter() }
         )
-        appGalleryController.rootContainer.visibility = View.GONE
-        contentArea.addView(appGalleryController.rootContainer, FrameLayout.LayoutParams(
-            ViewGroup.LayoutParams.MATCH_PARENT,
-            ViewGroup.LayoutParams.MATCH_PARENT
-        ))
 
         guideController = GuideAndOnboardingController(
             context = this,
@@ -261,11 +255,6 @@ class MainActivity : Activity() {
                 recreate()
             }
         )
-        guideController.rootContainer.visibility = View.GONE
-        contentArea.addView(guideController.rootContainer, FrameLayout.LayoutParams(
-            ViewGroup.LayoutParams.MATCH_PARENT,
-            ViewGroup.LayoutParams.MATCH_PARENT
-        ))
         refreshPinnedAppsShelf()
 
         mainLayout.addView(contentArea, LinearLayout.LayoutParams(
@@ -825,10 +814,26 @@ class MainActivity : Activity() {
             tabIndicators[i].setBackgroundColor(palette.accentGold)
         }
 
-        homeScroll.visibility = if (index == 0) View.VISIBLE else View.GONE
-        liveTvController.rootContainer.visibility = if (index == 1) View.VISIBLE else View.GONE
-        appGalleryController.rootContainer.visibility = if (index == 2) View.VISIBLE else View.GONE
-        guideController.rootContainer.visibility = if (index == 3) View.VISIBLE else View.GONE
+        val targetPane: View = when (index) {
+            0 -> homeScroll
+            1 -> liveTvController.rootContainer
+            2 -> appGalleryController.rootContainer
+            else -> guideController.rootContainer
+        }
+        targetPane.setBackgroundColor(palette.background)
+        targetPane.visibility = View.VISIBLE
+        if (targetPane.parent !== contentArea || contentArea.childCount != 1) {
+            contentArea.removeAllViews()
+            contentArea.addView(
+                targetPane,
+                FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.MATCH_PARENT
+                )
+            )
+        }
+        contentArea.invalidate()
+        focusOverlay.clearFocusFrame()
 
         if (focusFirstContent) {
             when (index) {
@@ -934,20 +939,42 @@ class MainActivity : Activity() {
         }
     }
 
+    private val localScreenFilter by lazy { ScreenFilterOverlay(this) }
+    private val localMiDrawer by lazy {
+        MiSideDrawerController(this, localScreenFilter) { finish() }
+    }
+
     private fun launchExternalApp(pkg: String, label: String) {
         val pm = packageManager
-        val intent = pm.getLeanbackLaunchIntentForPackage(pkg) ?: pm.getLaunchIntentForPackage(pkg)
+        val resolvedPkg = if (AppGalleryPolicy.isStoreTvPackage(pkg)) {
+            AppAutoInstaller.findInstalledStoreTvPackage(this) ?: pkg
+        } else {
+            pkg
+        }
+        val intent = pm.getLeanbackLaunchIntentForPackage(resolvedPkg) ?: pm.getLaunchIntentForPackage(resolvedPkg)
         if (intent != null) {
             intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             startActivity(intent)
         } else {
-            Toast.makeText(this, "$label belum terpasang di TV", Toast.LENGTH_SHORT).show()
+            when {
+                AppGalleryPolicy.isStoreTvPackage(pkg) -> AppAutoInstaller.installStoreTv(this)
+                pkg == TIZENTUBE_PKG -> AppAutoInstaller.installTizenTube(this)
+                else -> Toast.makeText(this, "$label belum terpasang di TV", Toast.LENGTH_SHORT).show()
+            }
         }
     }
 
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
         idleOverlay.resetIdleTimer()
         if (event.action == KeyEvent.ACTION_DOWN) {
+            if (MiSideDrawerController.isMiTriggerKey(event)) {
+                localMiDrawer.toggle()
+                return true
+            }
+            if (MiSideDrawerController.isMicTriggerKey(event)) {
+                startActivity(Intent(this, YouTubeVoiceBridgeActivity::class.java))
+                return true
+            }
             recentKeys.add(event.keyCode)
             if (recentKeys.size > secretCombo.size) {
                 recentKeys.removeAt(0)

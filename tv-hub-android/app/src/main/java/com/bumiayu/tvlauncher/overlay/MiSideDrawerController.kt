@@ -74,6 +74,10 @@ class MiSideDrawerController(
     private fun dp(v: Int): Int = (v * context.resources.displayMetrics.density).toInt()
 
     private fun overlayType(): Int {
+        val canOverlay = Build.VERSION.SDK_INT < Build.VERSION_CODES.M || Settings.canDrawOverlays(context)
+        if (!canOverlay && context is android.app.Activity) {
+            return WindowManager.LayoutParams.TYPE_APPLICATION
+        }
         return if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
         } else {
@@ -88,7 +92,8 @@ class MiSideDrawerController(
 
     fun show() {
         if (isVisible) return
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !Settings.canDrawOverlays(context)) {
+        val canOverlay = Build.VERSION.SDK_INT < Build.VERSION_CODES.M || Settings.canDrawOverlays(context)
+        if (!canOverlay && context !is android.app.Activity) {
             Toast.makeText(context, "Izinkan Overlay untuk membuka Laci Pengaturan MI", Toast.LENGTH_SHORT).show()
             return
         }
@@ -370,5 +375,25 @@ class MiSideDrawerController(
             }
         }
         openSetting(Settings.ACTION_CAST_SETTINGS)
+    }
+
+    companion object {
+        fun isMiTriggerKey(event: KeyEvent): Boolean {
+            val code = event.keyCode
+            val scan = event.scanCode
+            return code == KeyEvent.KEYCODE_MENU ||
+                code == KeyEvent.KEYCODE_F1 ||
+                code == KeyEvent.KEYCODE_SETTINGS ||
+                code == KeyEvent.KEYCODE_BOOKMARK ||
+                code == KeyEvent.KEYCODE_GUIDE ||
+                scan == 139 || scan == 249 || scan == 127
+        }
+
+        fun isMicTriggerKey(event: KeyEvent): Boolean {
+            val code = event.keyCode
+            return code == KeyEvent.KEYCODE_SEARCH ||
+                code == KeyEvent.KEYCODE_VOICE_ASSIST ||
+                code == KeyEvent.KEYCODE_ASSIST
+        }
     }
 }

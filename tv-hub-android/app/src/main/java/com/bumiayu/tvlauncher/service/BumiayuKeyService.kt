@@ -52,15 +52,8 @@ class BumiayuKeyService : AccessibilityService() {
             return true
         }
 
-        val code = event.keyCode
-        val scan = event.scanCode
-
         // 1. Xiaomi MI Button (intercept globally without stopping active app/video)
-        val isMiKey = code == KeyEvent.KEYCODE_MENU ||
-            code == KeyEvent.KEYCODE_F1 ||
-            code == KeyEvent.KEYCODE_SETTINGS ||
-            scan == 139 || scan == 249
-        if (isMiKey) {
+        if (MiSideDrawerController.isMiTriggerKey(event)) {
             if (::miDrawer.isInitialized) miDrawer.toggle()
             return true
         }
@@ -76,7 +69,7 @@ class BumiayuKeyService : AccessibilityService() {
         }
 
         // 3. Mic Button: 100% route to YouTube (TizenTube) when outside TizenTube
-        if ((code == KeyEvent.KEYCODE_SEARCH || code == KeyEvent.KEYCODE_VOICE_ASSIST) &&
+        if (MiSideDrawerController.isMicTriggerKey(event) &&
             currentForegroundPkg != MainActivity.TIZENTUBE_PKG
         ) {
             if (::miDrawer.isInitialized) miDrawer.hide()

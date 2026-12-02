@@ -2,6 +2,7 @@ package com.bumiayu.tvlauncher.player
 
 import android.app.Activity
 import android.content.Context
+import android.content.Intent
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
@@ -31,7 +32,10 @@ import com.bumiayu.tvlauncher.livetv.ChannelLaunchPolicy
 import com.bumiayu.tvlauncher.model.Channel
 import com.bumiayu.tvlauncher.model.SignalStatus
 import com.bumiayu.tvlauncher.model.StreamSource
+import com.bumiayu.tvlauncher.overlay.MiSideDrawerController
+import com.bumiayu.tvlauncher.overlay.ScreenFilterOverlay
 import com.bumiayu.tvlauncher.theme.ThemeManager
+import com.bumiayu.tvlauncher.voice.YouTubeVoiceBridgeActivity
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
@@ -519,8 +523,21 @@ class PlayerActivity : Activity() {
         }
     }
 
+    private val localScreenFilter by lazy { ScreenFilterOverlay(this) }
+    private val localMiDrawer by lazy {
+        MiSideDrawerController(this, localScreenFilter) { finish() }
+    }
+
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
         if (event.action == KeyEvent.ACTION_DOWN) {
+            if (MiSideDrawerController.isMiTriggerKey(event)) {
+                localMiDrawer.toggle()
+                return true
+            }
+            if (MiSideDrawerController.isMicTriggerKey(event)) {
+                startActivity(Intent(this, YouTubeVoiceBridgeActivity::class.java))
+                return true
+            }
             if (optionsOverlay.visibility == View.VISIBLE) {
                 if (event.keyCode == KeyEvent.KEYCODE_BACK) {
                     optionsOverlay.visibility = View.GONE
@@ -528,7 +545,6 @@ class PlayerActivity : Activity() {
                 }
                 return super.dispatchKeyEvent(event)
             }
-
             if (quickDrawer.visibility == View.VISIBLE) {
                 when (event.keyCode) {
                     KeyEvent.KEYCODE_BACK -> {
@@ -618,6 +634,8 @@ class PlayerActivity : Activity() {
     }
 
     override fun onDestroy() {
+        localMiDrawer.hide()
+        localScreenFilter.cleanup()
         handler.removeCallbacksAndMessages(null)
         mediaEngine.release()
         super.onDestroy()
