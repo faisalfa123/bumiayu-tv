@@ -23,8 +23,12 @@ import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
 import com.bumiayu.tvlauncher.core.NativeCore
+import com.bumiayu.tvlauncher.livetv.ChannelLaunchPolicy
+import com.bumiayu.tvlauncher.livetv.LaunchAction
+import com.bumiayu.tvlauncher.livetv.LiveTvViewController
 import com.bumiayu.tvlauncher.model.Channel
 import com.bumiayu.tvlauncher.model.SignalStatus
+import com.bumiayu.tvlauncher.player.PlayerActivity
 import com.bumiayu.tvlauncher.security.RamGuardian
 import com.bumiayu.tvlauncher.theme.ThemeManager
 import com.bumiayu.tvlauncher.ui.BrandIconType
@@ -66,6 +70,7 @@ class MainActivity : Activity() {
     private lateinit var homeContent: LinearLayout
     private lateinit var pinnedShelfSection: LinearLayout
     private lateinit var pinnedShelfRow: LinearLayout
+    private lateinit var liveTvController: LiveTvViewController
 
     private lateinit var headerController: HeaderStatusController
     private lateinit var audioManager: AudioManager
@@ -213,6 +218,15 @@ class MainActivity : Activity() {
         contentArea = FrameLayout(this)
         buildHomePane()
         contentArea.addView(homeScroll, FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        ))
+
+        liveTvController = LiveTvViewController(this, rootFrame, focusOverlay) { crumb ->
+            updateBreadcrumb(crumb)
+        }
+        liveTvController.rootContainer.visibility = View.GONE
+        contentArea.addView(liveTvController.rootContainer, FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.MATCH_PARENT
         ))
@@ -636,11 +650,22 @@ class MainActivity : Activity() {
     }
 
     private fun onChannelCardClicked(ch: Channel) {
-        if (ch.status == SignalStatus.RED) {
-            Toast.makeText(this, "Siaran Sedang Gangguan", Toast.LENGTH_SHORT).show()
-            return
+        when (val action = ChannelLaunchPolicy.onGridClick(ch.status)) {
+            is LaunchAction.ShowToast -> Toast.makeText(this, action.message, Toast.LENGTH_SHORT).show()
+            else -> {
+                val allNat = if (NativeCore.isLoaded) {
+                    Channel.parseList(NativeCore.getChannelsJson("fixed_top10", ""))
+                } else {
+                    listOf(ch)
+                }
+                val idx = allNat.indexOfFirst { it.id == ch.id }.coerceAtLeast(0)
+                val intent = Intent(this, PlayerActivity::class.java).apply {
+                    putExtra(PlayerActivity.EXTRA_CHANNELS_JSON, Channel.toJsonString(allNat))
+                    putExtra(PlayerActivity.EXTRA_START_INDEX, idx)
+                }
+                startActivity(intent)
+            }
         }
-        Toast.makeText(this, "Memutar ${ch.name}...", Toast.LENGTH_SHORT).show()
     }
 
     private fun runBackgroundProbeForVisibleChannels() {
@@ -762,11 +787,17 @@ class MainActivity : Activity() {
         }
 
         homeScroll.visibility = if (index == 0) View.VISIBLE else View.GONE
+        liveTvController.rootContainer.visibility = if (index == 1) View.VISIBLE else View.GONE
 
-        if (focusFirstContent && index == 0 && homeFixedCards.isNotEmpty()) {
-            homeScroll.post {
-                homeScroll.scrollTo(0, 0)
-                homeFixedCards[0].requestFocus()
+        if (focusFirstContent) {
+            when (index) {
+                0 -> if (homeFixedCards.isNotEmpty()) {
+                    homeScroll.post {
+                        homeScroll.scrollTo(0, 0)
+                        homeFixedCards[0].requestFocus()
+                    }
+                }
+                1 -> liveTvController.focusFirstSubtab()
             }
         }
     }
@@ -797,6 +828,7 @@ class MainActivity : Activity() {
         for (card in homeChannelCards) {
             card.background = cardBg.constantState?.newDrawable()?.mutate()
         }
+        liveTvController.applyTheme()
     }
 
     private fun colorForStatus(status: SignalStatus): Int {
