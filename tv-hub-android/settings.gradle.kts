@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "FaisalTVHub"
+rootProject.name = "BumiayuTVLauncher"
 include(":app")
