@@ -109,7 +109,7 @@ object AppAutoInstaller {
         val dp = { v: Int -> (v * context.resources.displayMetrics.density).toInt() }
         val box = LinearLayout(context).apply {
             orientation = LinearLayout.VERTICAL
-            setBackgroundColor(p.surfaceElevated)
+            setBackgroundColor(p.surfaceCard)
             setPadding(dp(24), dp(20), dp(24), dp(20))
         }
         val titleTv = TextView(context).apply {

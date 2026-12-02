@@ -59,7 +59,7 @@ class BumiayuKeyService : AccessibilityService() {
         }
 
         // 2. Circle Home Button (O): Always reset cleanly to Dashboard top
-        if (code == KeyEvent.KEYCODE_HOME) {
+        if (event.keyCode == KeyEvent.KEYCODE_HOME) {
             if (::miDrawer.isInitialized) miDrawer.hide()
             startActivity(Intent(this, MainActivity::class.java).apply {
                 action = MainActivity.ACTION_RESET_HOME
