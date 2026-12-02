@@ -3,11 +3,13 @@
 # Paket-paket ini krusial untuk kestabilan TV, Remote Suara, Play Store, dan DRM
 # ==============================================================================
 
-# Google Voice Assistant (Tombol Mic Remote Xiaomi)
+# Google Voice Driver (Tombol Mic Remote Bluetooth Xiaomi - Dilindungi di kedua mode debloat)
 com.google.android.katniss
 
-# Google Play Store & Services (Instalasi dan Pembaruan Aplikasi)
-com.android.vending
+# Xiaomi Miracast / Proyeksi Layar Nirkabel
+com.xiaomi.mitv.wfd
+
+# Google Play Services (Dimatikan hanya jika memilih Mode Debloat Ekstrem)
 com.google.android.gms
 com.google.android.gsf
 
