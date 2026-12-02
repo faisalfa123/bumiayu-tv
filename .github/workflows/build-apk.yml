@@ -105,8 +105,8 @@ jobs:
           (cd toolkit-win && zip -r ../release-assets/Bumiayu-Toolkit-Windows.zip .)
 
           cp release-assets/bumiayu-tv-armeabi-v7a-32bit.apk toolkit-win/apk/
-          curl -fsSL -L -o toolkit-win/apk/TizenTubeCobalt.apk "https://github.com/reisxd/TizenTubeCobalt/releases/latest/download/app-release.apk" || true
-          curl -fsSL -L -o toolkit-win/apk/AptoideTV.apk "https://tv.aptoide.com/download" || true
+          curl -fsSL -L -o toolkit-win/apk/TizenTubeCobalt.apk "https://github.com/reisxd/TizenTubeCobalt/releases/latest/download/cobalt-arm.apk" || true
+          curl -fsSL -L -o toolkit-win/apk/AptoideTV.apk "https://pool.apk.aptoide.com/carolyne-silva/cm-aptoidetv-pt-542-72049303-6212d8ef0991eaf05b32f8f0141dadb8.apk" || true
           (cd toolkit-win && zip -r ../release-assets/Bumiayu-Offline-Bundle.zip .)
 
       - name: Upload Artifacts
