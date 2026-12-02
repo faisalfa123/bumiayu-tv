@@ -362,7 +362,10 @@ class MainActivity : Activity() {
             val indicator = View(this).apply {
                 visibility = View.INVISIBLE
             }
-            tabWrap.addView(tv)
+            tabWrap.addView(tv, LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT
+            ))
             tabWrap.addView(indicator, LinearLayout.LayoutParams(dp(36), dp(3)).apply {
                 topMargin = dp(4)
             })
