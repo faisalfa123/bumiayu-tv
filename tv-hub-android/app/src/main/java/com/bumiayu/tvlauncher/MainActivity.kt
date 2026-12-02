@@ -31,6 +31,7 @@ import com.bumiayu.tvlauncher.model.SignalStatus
 import com.bumiayu.tvlauncher.player.PlayerActivity
 import com.bumiayu.tvlauncher.security.RamGuardian
 import com.bumiayu.tvlauncher.theme.ThemeManager
+import com.bumiayu.tvlauncher.vault.StealthVaultDialog
 import com.bumiayu.tvlauncher.ui.BrandIconType
 import com.bumiayu.tvlauncher.ui.BrandLogoView
 import com.bumiayu.tvlauncher.ui.HeaderStatusController
@@ -867,7 +868,7 @@ class MainActivity : Activity() {
             }
             if (activeTabIndex == 2 && recentKeys == secretCombo) {
                 recentKeys.clear()
-                Toast.makeText(this, "Brankas Privasi siap diaktifkan", Toast.LENGTH_SHORT).show()
+                StealthVaultDialog.open(this)
                 return true
             }
             if (event.keyCode == KeyEvent.KEYCODE_DPAD_CENTER || event.keyCode == KeyEvent.KEYCODE_ENTER) {
