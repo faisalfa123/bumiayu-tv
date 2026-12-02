@@ -22,7 +22,10 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
+import com.bumiayu.tvlauncher.apps.AppGalleryController
+import com.bumiayu.tvlauncher.apps.AppGalleryPolicy
 import com.bumiayu.tvlauncher.core.NativeCore
+import com.bumiayu.tvlauncher.guide.GuideAndOnboardingController
 import com.bumiayu.tvlauncher.livetv.ChannelLaunchPolicy
 import com.bumiayu.tvlauncher.livetv.LaunchAction
 import com.bumiayu.tvlauncher.livetv.LiveTvViewController
@@ -72,6 +75,8 @@ class MainActivity : Activity() {
     private lateinit var pinnedShelfSection: LinearLayout
     private lateinit var pinnedShelfRow: LinearLayout
     private lateinit var liveTvController: LiveTvViewController
+    private lateinit var appGalleryController: AppGalleryController
+    private lateinit var guideController: GuideAndOnboardingController
 
     private lateinit var headerController: HeaderStatusController
     private lateinit var audioManager: AudioManager
@@ -231,6 +236,36 @@ class MainActivity : Activity() {
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.MATCH_PARENT
         ))
+
+        appGalleryController = AppGalleryController(
+            context = this,
+            rootFrame = rootFrame,
+            focusOverlay = focusOverlay,
+            onBreadcrumb = { crumb -> updateBreadcrumb(crumb) },
+            onPinnedChanged = { refreshPinnedAppsShelf() },
+            onM3uImported = { liveTvController.renderCurrentSubfilter() }
+        )
+        appGalleryController.rootContainer.visibility = View.GONE
+        contentArea.addView(appGalleryController.rootContainer, FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        ))
+
+        guideController = GuideAndOnboardingController(
+            context = this,
+            rootFrame = rootFrame,
+            focusOverlay = focusOverlay,
+            onThemeOrFontChanged = {
+                applyThemeToUi()
+                recreate()
+            }
+        )
+        guideController.rootContainer.visibility = View.GONE
+        contentArea.addView(guideController.rootContainer, FrameLayout.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        ))
+        refreshPinnedAppsShelf()
 
         mainLayout.addView(contentArea, LinearLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
@@ -789,6 +824,8 @@ class MainActivity : Activity() {
 
         homeScroll.visibility = if (index == 0) View.VISIBLE else View.GONE
         liveTvController.rootContainer.visibility = if (index == 1) View.VISIBLE else View.GONE
+        appGalleryController.rootContainer.visibility = if (index == 2) View.VISIBLE else View.GONE
+        guideController.rootContainer.visibility = if (index == 3) View.VISIBLE else View.GONE
 
         if (focusFirstContent) {
             when (index) {
@@ -799,6 +836,8 @@ class MainActivity : Activity() {
                     }
                 }
                 1 -> liveTvController.focusFirstSubtab()
+                2 -> appGalleryController.focusFirstItem()
+                3 -> guideController.focusFirstItem()
             }
         }
     }
@@ -830,6 +869,50 @@ class MainActivity : Activity() {
             card.background = cardBg.constantState?.newDrawable()?.mutate()
         }
         liveTvController.applyTheme()
+        appGalleryController.rebuild()
+        guideController.rebuildUi()
+    }
+
+    private fun refreshPinnedAppsShelf() {
+        pinnedShelfRow.removeAllViews()
+        val prefs = getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
+        val arr = org.json.JSONArray(prefs.getString("pinned_pkgs_json", "[]") ?: "[]")
+        if (arr.length() == 0) {
+            pinnedShelfSection.visibility = View.GONE
+            return
+        }
+        pinnedShelfSection.visibility = View.VISIBLE
+        val pm = packageManager
+        val p = ThemeManager.current()
+        for (i in 0 until arr.length()) {
+            val pkg = arr.optString(i)
+            val appInfo = try { pm.getApplicationInfo(pkg, 0) } catch (_: Exception) { continue }
+            val label = AppGalleryPolicy.displayNameForPackage(pkg, pm.getApplicationLabel(appInfo).toString())
+            val btn = TextView(this).apply {
+                text = label
+                isFocusable = true
+                isFocusableInTouchMode = true
+                gravity = Gravity.CENTER
+                setTextColor(p.textPrimary)
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, ThemeManager.scaledSp(15f))
+                typeface = Typeface.DEFAULT_BOLD
+                setPadding(dp(16), dp(12), dp(16), dp(12))
+                background = GradientDrawable().apply {
+                    setColor(p.surfaceCard)
+                    cornerRadius = dp(10).toFloat()
+                    setStroke(dp(1), p.borderSubtle)
+                }
+                setOnClickListener { launchExternalApp(pkg, label) }
+                setOnFocusChangeListener { v, hasFocus ->
+                    animateCardFocus(v, hasFocus)
+                    if (hasFocus) {
+                        focusOverlay.snapOrSlideTo(v, rootFrame, 1.07f)
+                        updateBreadcrumb("Beranda > Aplikasi Disematkan > $label")
+                    }
+                }
+            }
+            pinnedShelfRow.addView(btn, LinearLayout.LayoutParams(dp(170), dp(72)).apply { rightMargin = dp(12) })
+        }
     }
 
     private fun colorForStatus(status: SignalStatus): Int {
