@@ -210,6 +210,7 @@ class MainActivity : Activity() {
 
     private fun buildRootUi() {
         rootFrame = FrameLayout(this)
+        focusOverlay = SlidingFocusFrameView(this)
 
         mainLayout = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -280,7 +281,6 @@ class MainActivity : Activity() {
             ViewGroup.LayoutParams.MATCH_PARENT
         ))
 
-        focusOverlay = SlidingFocusFrameView(this)
         rootFrame.addView(focusOverlay, FrameLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             ViewGroup.LayoutParams.MATCH_PARENT
