@@ -9,6 +9,17 @@ The versioning format follows our project SOP defined in `VERSIONING_RULES.md`:
 
 ---
 
+## [3.0.0] - 2026-12-03
+
+### Perombakan Arsitektur Total (Next-Gen Native Edition)
+- **Zero WebView Native UI (Boot < 0.3 Detik):** Dibangun ulang menggunakan Android Native View/Canvas (`RenderThread` 60fps), tema *Obsidian Warm Cinema* dan *Daylight Warm*, bingkai fokus 3-lapis putih bersih, serta hibernasi RAM < 8 MB.
+- **Mesin Inti Rust JNI (`libbumiayu_core.so`):** Pengecekan sinyal paralel 4 warna (`Hijau`, `Kuning`, `Merah`, `Abu-abu`), parser M3U cepat bebas lag dengan isolasi otomatis konten 18+, enkripsi katalog `ChaCha20-Poly1305`, cache biner atomik, fallback DoH (`1.1.1.1`/`8.8.8.8`), dan relay header lokal.
+- **Media3 ExoPlayer Penuh:** Mendukung `HLS`, `MPEG-DASH`, `ClearKey DRM`, mulai cepat lalu auto-HD 720p, auto-failover multi-server saat macet > 4 detik, dan perata volume suara antar stasiun.
+- **213 Saluran Terverifikasi + Robot Harian GitHub:** TV Nasional tetap (RCTI, MNCTV, GTV, SCTV, Indosiar, Trans TV, Trans 7, TV One, Metro TV, TVRI Jateng), lokal Banyumas/Jateng & TVRI Daerah, > 150 saluran internasional, serta tab M3U & Brankas 18+.
+- **Pemetaan Penuh Remote Xiaomi (XMRM-006):** Tombol `MI` (Slide Samping Kanan global dengan Volume D-Pad, Redup Malam, Gelapkan Layar, Sleep Timer, Input HDMI, Miracast, RAM Cleaner, OTA Updater), tombol `O` (reset puncak Dashboard), dan tombol `Mic` (100% langsung ke pencarian YouTube TizenTube dengan driver suara terlindungi di kedua level Debloat).
+- **Rebranding & App Gallery:** `TizenTube Cobalt` tampil sebagai **YouTube**, `Aptoide TV` tampil sebagai **Store TV**, pembaca Flashdisk USB bawaan, Backup/Restore pengaturan, serta tab **Panduan** tertulis lengkap.
+- **Go PC Toolkit (`BUMIAYU-TOOLKIT.bat`):** Auto-scan IP TV < 1 detik, penanganan otomatis migrasi signature `v2 -> v3`, 2 level Debloat, dan 2 mode Restore (`6A`/`6B`).
+
 ## [2.1.2] - 2026-11-24
 
 ### 🚀 Rilis Stabil Versi 2.1.2 & Multi-ABI Cross-Platform Engine

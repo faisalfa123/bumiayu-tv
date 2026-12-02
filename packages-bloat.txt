@@ -26,6 +26,9 @@ com.miui.analytics
 com.xiaomi.mitv.tracker
 
 # --- Stock Android TV Heavy Launcher & Ads Channels ---
-# Digantikan oleh Flix Launcher yang jauh lebih ringan (< 1MB) & bebas iklan
+# Digantikan oleh Bumiayu TV v3.0.0 Native + TizenTube + Store TV (Aptoide TV)
 com.google.android.tvlauncher
 com.google.android.tvrecommendations
+com.google.android.youtube.tv
+com.google.android.youtube.tvmusic
+com.android.vending

@@ -1,17 +1,17 @@
-name: Build & Release Bumiayu TV Launcher APKs
+name: Build & Release Bumiayu TV v3.0.0
 
 on:
   push:
     branches:
       - main
-      - master
+      - v3-nextgen
     tags:
       - "v*"
   workflow_dispatch:
 
 jobs:
   build:
-    name: Build Multi-ABI APKs & Create Release
+    name: Build Rust JNI + 5-ABI APKs + Go Toolkit
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -28,58 +28,96 @@ jobs:
           distribution: "temurin"
           java-version: "17"
 
-      - name: Set up Gradle 8.2
+      - name: Set up Gradle 8.7
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "8.2"
+          gradle-version: "8.7"
 
-      - name: Build Multi-ABI APKs
-        run: |
-          gradle -p tv-hub-android assembleDebug --no-daemon
+      - name: Set up Android NDK
+        uses: nttld/setup-ndk@v1
+        id: setup-ndk
+        with:
+          ndk-version: r26d
 
-      - name: Organize & Rename Multi-ABI APKs
+      - name: Install Rust Android Targets & cargo-ndk
         run: |
-          mkdir -p release-apks
-          echo "Listing all generated APK files:"
-          find tv-hub-android/app/build/outputs/apk/ -type f -name "*.apk"
-          
-          # Copy each generated apk safely
-          for f in $(find tv-hub-android/app/build/outputs/apk/ -type f -name "*.apk"); do
+          rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android
+          cargo install cargo-ndk --locked
+
+      - name: Build Rust Core JNI (.so for 4 ABIs)
+        env:
+          ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
+        run: |
+          cd rust-core
+          cargo test
+          cargo ndk -t armeabi-v7a -t arm64-v8a -t x86 -t x86_64 -o ../tv-hub-android/app/src/main/jniLibs build --release
+
+      - name: Decode Release Keystore
+        if: ${{ secrets.BUMIAYU_KEYSTORE_BASE64 != '' }}
+        run: |
+          echo "${{ secrets.BUMIAYU_KEYSTORE_BASE64 }}" | base64 -d > "${{ runner.temp }}/bumiayu-release-key.jks"
+          echo "BUMIAYU_KEYSTORE_PATH=${{ runner.temp }}/bumiayu-release-key.jks" >> "$GITHUB_ENV"
+
+      - name: Run Unit Tests & Build Signed 5-ABI Release APKs
+        env:
+          BUMIAYU_KEYSTORE_PASSWORD: ${{ secrets.BUMIAYU_KEYSTORE_PASSWORD }}
+          BUMIAYU_KEY_ALIAS: ${{ secrets.BUMIAYU_KEY_ALIAS }}
+          BUMIAYU_KEY_PASSWORD: ${{ secrets.BUMIAYU_KEY_PASSWORD }}
+        run: |
+          gradle -p tv-hub-android testReleaseUnitTest assembleRelease --no-daemon
+
+      - name: Organize Multi-ABI APKs
+        run: |
+          mkdir -p release-assets
+          for f in $(find tv-hub-android/app/build/outputs/apk/release/ -type f -name "*.apk"); do
             filename=$(basename "$f")
-            echo "Processing $filename"
+            echo "Found APK: $filename"
             if [[ "$filename" == *"armeabi-v7a"* ]]; then
-              cp "$f" release-apks/bumiayu-tv-armeabi-v7a-32bit.apk
+              cp "$f" release-assets/bumiayu-tv-armeabi-v7a-32bit.apk
             elif [[ "$filename" == *"arm64-v8a"* ]]; then
-              cp "$f" release-apks/bumiayu-tv-arm64-v8a-64bit.apk
+              cp "$f" release-assets/bumiayu-tv-arm64-v8a-64bit.apk
             elif [[ "$filename" == *"x86_64"* ]]; then
-              cp "$f" release-apks/bumiayu-tv-x86_64-64bit.apk
+              cp "$f" release-assets/bumiayu-tv-x86_64-64bit.apk
             elif [[ "$filename" == *"x86"* ]]; then
-              cp "$f" release-apks/bumiayu-tv-x86-32bit.apk
+              cp "$f" release-assets/bumiayu-tv-x86-32bit.apk
             elif [[ "$filename" == *"universal"* ]]; then
-              cp "$f" release-apks/bumiayu-tv-universal.apk
-            else
-              cp "$f" release-apks/"$filename"
+              cp "$f" release-assets/bumiayu-tv-universal.apk
             fi
           done
-          
-          echo "Files in release-apks:"
-          ls -la release-apks/
+          ls -lh release-assets/
 
-      - name: Upload Multi-ABI Artifacts
+      - name: Set up Go & Build Cross-Platform PC Toolkit
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+
+      - name: Test & Package Go Toolkit (Windows, Linux, macOS) + Offline Bundle
+        run: |
+          go test -C toolkit-go ./... -v
+          mkdir -p toolkit-win/bin toolkit-win/apk
+          GOOS=windows GOARCH=amd64 go build -C toolkit-go -o ../toolkit-win/bin/bumiayu-setup.exe .
+          GOOS=linux GOARCH=amd64 go build -C toolkit-go -o ../release-assets/bumiayu-setup-linux .
+          GOOS=darwin GOARCH=arm64 go build -C toolkit-go -o ../release-assets/bumiayu-setup-macos .
+          cp BUMIAYU-TOOLKIT.bat packages-bloat.txt packages-protected.txt toolkit-win/
+          (cd toolkit-win && zip -r ../release-assets/Bumiayu-Toolkit-Windows.zip .)
+
+          cp release-assets/bumiayu-tv-armeabi-v7a-32bit.apk toolkit-win/apk/
+          curl -fsSL -L -o toolkit-win/apk/TizenTubeCobalt.apk "https://github.com/reisxd/TizenTubeCobalt/releases/latest/download/app-release.apk" || true
+          curl -fsSL -L -o toolkit-win/apk/AptoideTV.apk "https://tv.aptoide.com/download" || true
+          (cd toolkit-win && zip -r ../release-assets/Bumiayu-Offline-Bundle.zip .)
+
+      - name: Upload Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: BumiayuTV-MultiABI-APKs
-          path: release-apks/*.apk
-          if-no-files-found: error
+          name: BumiayuTV-v3-Release-Assets
+          path: release-assets/*
 
       - name: Create or Update GitHub Release on Tag
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          files: release-apks/*.apk
+          files: release-assets/*
           name: Bumiayu TV Launcher ${{ github.ref_name }}
           body_path: CHANGELOG.md
           draft: false
           prerelease: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

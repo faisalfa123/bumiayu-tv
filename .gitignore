@@ -2,6 +2,12 @@ bin/
 apk/
 apps-config.json
 disabled-packages-backup.txt
+.superpowers/
 tv-hub-android/.gradle/
 tv-hub-android/build/
 tv-hub-android/app/build/
+tv-hub-android/local.properties
+tv-hub-android/keystore/*.jks
+tv-hub-android/keystore/*.p12
+tv-hub-android/keystore/keystore.properties
+rust-core/target/

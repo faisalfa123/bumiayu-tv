@@ -1,0 +1,38 @@
+name: Daily Channel Health Bot
+
+on:
+  schedule:
+    - cron: "0 19 * * *"
+  workflow_dispatch:
+
+jobs:
+  check-and-compile:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+
+      - name: Run Go unit tests and daily health bot
+        run: |
+          cd channels
+          go test ./... -v
+          go run compile_catalog.go --bot --input master_channels.json --out-asset ../tv-hub-android/app/src/main/assets/catalog.bin --out-repo catalog.bin
+
+      - name: Commit updated channel catalog if changed
+        run: |
+          git config user.name "Bumiayu TV Health Bot"
+          git config user.email "bot@bumiayu.tv"
+          git add channels/master_channels.json channels/catalog.bin tv-hub-android/app/src/main/assets/catalog.bin
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(channels): daily health bot stream verification update"
+            git push
+          else
+            echo "No channel updates needed today."
+          fi
