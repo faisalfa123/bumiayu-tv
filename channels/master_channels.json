@@ -1,0 +1,3877 @@
+{
+  "version": 300,
+  "updatedAt": "2026-12-03T00:00:00Z",
+  "publicChannels": [
+    {
+      "id": "rcti",
+      "number": 1,
+      "name": "RCTI",
+      "category": "nasional",
+      "groupTitle": "Hiburan Nasional",
+      "logoKey": "rcti",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/rcti.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://rcti-stream.dens.tv/h/h12/01.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://live.vidio.com/hls/rcti/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "mnctv",
+      "number": 2,
+      "name": "MNCTV",
+      "category": "nasional",
+      "groupTitle": "Keluarga & Dangdut",
+      "logoKey": "mnctv",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/mnctv.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://mnctv-stream.dens.tv/h/h13/01.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "gtv",
+      "number": 3,
+      "name": "GTV",
+      "category": "nasional",
+      "groupTitle": "Hiburan & Animasi",
+      "logoKey": "gtv",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/gtv.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://gtv-stream.dens.tv/h/h14/01.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "sctv",
+      "number": 4,
+      "name": "SCTV",
+      "category": "nasional",
+      "groupTitle": "Sinetron & FTV",
+      "logoKey": "sctv",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/sctv.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://live.vidio.com/hls/sctv/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "indosiar",
+      "number": 5,
+      "name": "Indosiar",
+      "category": "nasional",
+      "groupTitle": "Liga & Hiburan",
+      "logoKey": "indosiar",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/indosiar.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://live.vidio.com/hls/indosiar/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "transtv",
+      "number": 6,
+      "name": "Trans TV",
+      "category": "nasional",
+      "groupTitle": "Bioskop & Lifestyle",
+      "logoKey": "transtv",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://video.detik.com/transtv/smil:transtv.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "trans7",
+      "number": 7,
+      "name": "Trans 7",
+      "category": "nasional",
+      "groupTitle": "Komedi & Petualangan",
+      "logoKey": "trans7",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://video.detik.com/trans7/smil:trans7.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvone",
+      "number": 8,
+      "name": "TV One",
+      "category": "nasional",
+      "groupTitle": "Berita & Olahraga",
+      "logoKey": "tvone",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/tvone.m3u8",
+          "format": "hls"
+        },
+        {
+          "url": "https://op-group1-swiftservehd-1.dens.tv/h/h40/01.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "metrotv",
+      "number": 9,
+      "name": "Metro TV",
+      "category": "nasional",
+      "groupTitle": "Berita 24 Jam",
+      "logoKey": "metrotv",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_jateng",
+      "number": 10,
+      "name": "TVRI Jawa Tengah",
+      "category": "nasional",
+      "groupTitle": "Daerah & Budaya Jateng",
+      "logoKey": "tvri_jateng",
+      "isFixedTop10": true,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_nasional",
+      "number": 11,
+      "name": "TVRI Nasional",
+      "category": "nasional",
+      "groupTitle": "Pemersatu Bangsa",
+      "logoKey": "tvri",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "antv",
+      "number": 12,
+      "name": "ANTV",
+      "category": "nasional",
+      "groupTitle": "Drama & Keluarga",
+      "logoKey": "antv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/antv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "rtv",
+      "number": 13,
+      "name": "RTV",
+      "category": "nasional",
+      "groupTitle": "Kartun & Keluarga",
+      "logoKey": "rtv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "kompastv",
+      "number": 14,
+      "name": "Kompas TV",
+      "category": "nasional",
+      "groupTitle": "Berita & Talkshow",
+      "logoKey": "kompastv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/kompastv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "inews",
+      "number": 15,
+      "name": "iNews",
+      "category": "nasional",
+      "groupTitle": "Berita & Olahraga",
+      "logoKey": "inews",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/inews.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "cnnid",
+      "number": 16,
+      "name": "CNN Indonesia",
+      "category": "nasional",
+      "groupTitle": "Berita Nasional & Dunia",
+      "logoKey": "cnnid",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "cnbcid",
+      "number": 17,
+      "name": "CNBC Indonesia",
+      "category": "nasional",
+      "groupTitle": "Ekonomi & Bisnis",
+      "logoKey": "cnbcid",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "mdtv",
+      "number": 18,
+      "name": "MDTV (NET.)",
+      "category": "nasional",
+      "groupTitle": "Hiburan & Serial",
+      "logoKey": "nettv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/nettv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "nusantaratv",
+      "number": 19,
+      "name": "Nusantara TV",
+      "category": "nasional",
+      "groupTitle": "Berita & Budaya",
+      "logoKey": "nusantaratv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "moji",
+      "number": 20,
+      "name": "Moji",
+      "category": "nasional",
+      "groupTitle": "Olahraga & Voli",
+      "logoKey": "moji",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tv-online.cloud/live/moji.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_sport",
+      "number": 21,
+      "name": "TVRI Sport",
+      "category": "nasional",
+      "groupTitle": "Olahraga Nasional",
+      "logoKey": "tvri_sport",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_world",
+      "number": 22,
+      "name": "TVRI World",
+      "category": "nasional",
+      "groupTitle": "Siaran Internasional RI",
+      "logoKey": "tvri_world",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "bmstv",
+      "number": 23,
+      "name": "BMS TV Purwokerto",
+      "category": "daerah",
+      "groupTitle": "Lokal Banyumas Raya",
+      "logoKey": "bmstv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.bmstv.id/hls/bmstv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "satelittv",
+      "number": 24,
+      "name": "Satelit TV Purwokerto",
+      "category": "daerah",
+      "groupTitle": "Lokal Banyumas Raya",
+      "logoKey": "satelittv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.satelittv.id/hls/live.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvku",
+      "number": 25,
+      "name": "TVKU Semarang",
+      "category": "daerah",
+      "groupTitle": "Lokal Jawa Tengah",
+      "logoKey": "tvku",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tvku.siar.us/tvku/live/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tatv",
+      "number": 26,
+      "name": "TATV Solo",
+      "category": "daerah",
+      "groupTitle": "Lokal Jawa Tengah",
+      "logoKey": "tatv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://tatv.siar.us/tatv/live/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "jogjatv",
+      "number": 27,
+      "name": "Jogja TV",
+      "category": "daerah",
+      "groupTitle": "Lokal DIY",
+      "logoKey": "jogjatv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jogjatv.siar.us/jogjatv/live/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "jawapostv",
+      "number": 28,
+      "name": "Jawa Pos TV",
+      "category": "daerah",
+      "groupTitle": "Berita Metropolitan",
+      "logoKey": "jawapostv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "jaktv",
+      "number": 29,
+      "name": "JakTV",
+      "category": "daerah",
+      "groupTitle": "Lokal Jakarta",
+      "logoKey": "jaktv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jaktv.siar.us/jaktv/live/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "balitv",
+      "number": 30,
+      "name": "Bali TV",
+      "category": "daerah",
+      "groupTitle": "Lokal Bali",
+      "logoKey": "balitv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://balitv.siar.us/balitv/live/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tv9",
+      "number": 31,
+      "name": "TV9 Nusantara",
+      "category": "daerah",
+      "groupTitle": "Religi & Budaya Jatim",
+      "logoKey": "tv9",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "ahsantv",
+      "number": 32,
+      "name": "Ahsan TV",
+      "category": "daerah",
+      "groupTitle": "Edukasi Islami",
+      "logoKey": "ahsantv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "ugtv",
+      "number": 33,
+      "name": "UGTV Gunadarma",
+      "category": "daerah",
+      "groupTitle": "Pendidikan & Sains",
+      "logoKey": "ugtv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "aktv",
+      "number": 34,
+      "name": "AKTV Bandung",
+      "category": "daerah",
+      "groupTitle": "Lokal Jawa Barat",
+      "logoKey": "aktv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://akativi.siar.us/live/akativi.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "ammedia",
+      "number": 35,
+      "name": "AM Media",
+      "category": "daerah",
+      "groupTitle": "Religi & Komunitas",
+      "logoKey": "ammedia",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "brtv",
+      "number": 36,
+      "name": "BRTV Indonesia",
+      "category": "daerah",
+      "groupTitle": "Kreatif & Inspiratif",
+      "logoKey": "brtv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_jogja",
+      "number": 37,
+      "name": "TVRI Yogyakarta",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah DIY",
+      "logoKey": "tvri_jogja",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_jatim",
+      "number": 38,
+      "name": "TVRI Jawa Timur",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Jatim",
+      "logoKey": "tvri_jatim",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_jabar",
+      "number": 39,
+      "name": "TVRI Jawa Barat",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Jabar",
+      "logoKey": "tvri_jabar",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_bali",
+      "number": 40,
+      "name": "TVRI Bali",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Bali",
+      "logoKey": "tvri_bali",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_aceh",
+      "number": 41,
+      "name": "TVRI Aceh",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Aceh",
+      "logoKey": "tvri_aceh",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_sumut",
+      "number": 42,
+      "name": "TVRI Sumatera Utara",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Sumut",
+      "logoKey": "tvri_sumut",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_sumbar",
+      "number": 43,
+      "name": "TVRI Sumatera Barat",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Sumbar",
+      "logoKey": "tvri_sumbar",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_riau",
+      "number": 44,
+      "name": "TVRI Riau",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Riau",
+      "logoKey": "tvri_riau",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Riau/hls/Riau.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_kalsel",
+      "number": 45,
+      "name": "TVRI Kalimantan Selatan",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Kalsel",
+      "logoKey": "tvri_kalsel",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_kaltim",
+      "number": 46,
+      "name": "TVRI Kalimantan Timur",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Kaltim",
+      "logoKey": "tvri_kaltim",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_sulsel",
+      "number": 47,
+      "name": "TVRI Sulawesi Selatan",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Sulsel",
+      "logoKey": "tvri_sulsel",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "tvri_papua",
+      "number": 48,
+      "name": "TVRI Papua",
+      "category": "daerah",
+      "groupTitle": "TVRI Daerah Papua",
+      "logoKey": "tvri_papua",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_1_nhk_world_japan",
+      "number": 49,
+      "name": "NHK World Japan",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_nhk_world_japan",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_2_dw_english",
+      "number": 50,
+      "name": "DW English",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_dw_english",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_3_al_jazeera_english",
+      "number": 51,
+      "name": "Al Jazeera English",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_jazeera_english",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live-hls-web-aje.getaj.net/AJE/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_4_cna_singapore",
+      "number": 52,
+      "name": "CNA Singapore",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_cna_singapore",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_5_france_24_english",
+      "number": 53,
+      "name": "France 24 English",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_france_24_english",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://amg00106-france24-france24-rakuten-en-c750r.amagi.tv/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_6_red_bull_tv",
+      "number": 54,
+      "name": "Red Bull TV",
+      "category": "internasional",
+      "groupTitle": "Olahraga",
+      "logoKey": "intl_red_bull_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_928.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_7_makkah_live_tv",
+      "number": 55,
+      "name": "Makkah Live TV",
+      "category": "internasional",
+      "groupTitle": "Religi 24 Jam",
+      "logoKey": "intl_makkah_live_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://win.holol.com/live/quran/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_8_madinah_live_tv",
+      "number": 56,
+      "name": "Madinah Live TV",
+      "category": "internasional",
+      "groupTitle": "Religi 24 Jam",
+      "logoKey": "intl_madinah_live_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://win.holol.com/live/sunnah/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_9_2gb",
+      "number": 57,
+      "name": "2GB",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_2gb",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://2gblive.akamaized.net/hls/live/2033805/2GB/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_10_13_siam_thai",
+      "number": 58,
+      "name": "13 Siam Thai",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_13_siam_thai",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.x2.co.th/live/13livetv-th.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_11_3aw",
+      "number": 59,
+      "name": "3AW",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_3aw",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://3awlive.akamaized.net/hls/live/2032295/3AW/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_12_6pr",
+      "number": 60,
+      "name": "6PR",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_6pr",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://6prlive.akamaized.net/hls/live/2033806/6PR/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_13_4tv_news",
+      "number": 61,
+      "name": "4TV News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_4tv_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_14_10_tv",
+      "number": 62,
+      "name": "10 TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_10_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_15_6_tv_telugu",
+      "number": 63,
+      "name": "6 TV Telugu",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_6_tv_telugu",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_16_99tv",
+      "number": 64,
+      "name": "99TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_99tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn.pishow.tv/ott/live/1211/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_17_24_news",
+      "number": 65,
+      "name": "24 News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_24_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_18_24_7_canal_de_noticias",
+      "number": 66,
+      "name": "24/7 Canal de Noticias",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_24_7_canal_de_noticias",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_19_100_news",
+      "number": 67,
+      "name": "100% NEWS",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_100_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_20_24_kanal",
+      "number": 68,
+      "name": "24 Kanal",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_24_kanal",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn15.live-tv.cloud/ua_infinitas_tv/news24-abr/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_21_30a_lionel_nation",
+      "number": 69,
+      "name": "30A Lionel Nation",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_30a_lionel_nation",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://30a-tv.com/ln.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_22_30a_georgia_hollywood_re",
+      "number": 70,
+      "name": "30A Georgia Hollywood Review",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_30a_georgia_hollywood_re",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://30a-tv.com/gh.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_23_4dmas_noticias_tv_1080p_",
+      "number": 71,
+      "name": "4Dmas Noticias TV (1080p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_4dmas_noticias_tv_1080p_",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_24_30a_loomered_tv",
+      "number": 72,
+      "name": "30A Loomered TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_30a_loomered_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://30a-tv.com/loomer.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_25_24_horas_catalunya",
+      "number": 73,
+      "name": "24 Horas Catalunya",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_24_horas_catalunya",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_26_3catinfo",
+      "number": 74,
+      "name": "3CatInfo",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_3catinfo",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_27_24_horas",
+      "number": 75,
+      "name": "24 Horas",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_24_horas",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_28_9_plus_news",
+      "number": 76,
+      "name": "9 Plus News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_9_plus_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.ottlive.co.in/9plusnews/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_29_24",
+      "number": 77,
+      "name": ":24",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_24",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://88.212.15.50/live/test_trojka_25p/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_30_abc_news_australia",
+      "number": 78,
+      "name": "ABC News (Australia)",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_australia",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_31_24_news_hd",
+      "number": 79,
+      "name": "24 News HD",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_24_news_hd",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_32_aaj_tak",
+      "number": 80,
+      "name": "Aaj Tak",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_aaj_tak",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_33_abc_news_live_2",
+      "number": 81,
+      "name": "ABC News Live 2",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_2",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_34_aaj_tak_hd",
+      "number": 82,
+      "name": "Aaj Tak HD",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_aaj_tak_hd",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_35_7_info",
+      "number": 83,
+      "name": "7 Info",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_7_info",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_36_abc_news_live_3",
+      "number": 84,
+      "name": "ABC News Live 3",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_3",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_37_abc_news_live_5",
+      "number": 85,
+      "name": "ABC News Live 5",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_5",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/173a6e46d5c5423d9611bc7fb7899c73/abcn-live-05-cmaf-manifest/abcn-live-05-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_38_abc_news_live_4",
+      "number": 86,
+      "name": "ABC News Live 4",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_4",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/73789642c651477a9dda4ddf9e97cebd/abcn-live-04-cmaf-manifest/abcn-live-04-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_39_abc_news_live_8",
+      "number": 87,
+      "name": "ABC News Live 8",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_8",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/b95119c72ad7477ca49c4d9dfd1271d5/abcn-live-08-cmaf-manifest/abcn-live-08-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_40_abc_news_live_9",
+      "number": 88,
+      "name": "ABC News Live 9",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_9",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/4122fc2fd19e4064861b3c6a096286fb/abcn-live-09-cmaf-manifest/abcn-live-09-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_41_abc_news_live_10",
+      "number": 89,
+      "name": "ABC News Live 10",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_10",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/6a597119dbd5428a82dc11a2f514a1a2/abcn-live-10-cmaf-manifest/abcn-live-10-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_42_abante_tv",
+      "number": 90,
+      "name": "Abante TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abante_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_43_365_news",
+      "number": 91,
+      "name": "365 News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_365_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_44_abp_majha",
+      "number": 92,
+      "name": "ABP Majha",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abp_majha",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn.pishow.tv/ott/live/471/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_45_abp_ganga",
+      "number": 93,
+      "name": "ABP Ganga",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abp_ganga",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_46_abc_news_live",
+      "number": 94,
+      "name": "ABC News Live",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_47_abp_asmita",
+      "number": 95,
+      "name": "ABP Asmita",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abp_asmita",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_48_abp_ananda",
+      "number": 96,
+      "name": "ABP Ananda",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abp_ananda",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_49_abp_sanjha",
+      "number": 97,
+      "name": "ABP Sanjha",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abp_sanjha",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://fta.ektv.in/live/641/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_50_a2_cnn",
+      "number": 98,
+      "name": "A2 CNN",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_a2_cnn",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_51_aaj_ki_khabar",
+      "number": 99,
+      "name": "Aaj Ki Khabar",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_aaj_ki_khabar",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.ottlive.co.in/aajkikhabar/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_52_abc_news_live_6",
+      "number": 100,
+      "name": "ABC News Live 6",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_6",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/9a9ee355c85a41139f57059aa69e2dbb/abcn-live-06-cmaf-manifest/abcn-live-06-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_53_abp_news",
+      "number": 101,
+      "name": "ABP News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abp_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_54_a24_paraguay",
+      "number": 102,
+      "name": "A24 Paraguay",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_a24_paraguay",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://a24-live.argosworkspace.com/a24/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_55_abc_news_india",
+      "number": 103,
+      "name": "ABC News (India)",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_india",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.ottlive.co.in/abcnews/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_56_abc_news_live_7",
+      "number": 104,
+      "name": "ABC News Live 7",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_7",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/154d2c2958f641ebaff682b130320ea5/abcn-live-07-cmaf-manifest/abcn-live-07-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_57_a_haber",
+      "number": 105,
+      "name": "A Haber",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_a_haber",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_58_africanews_french",
+      "number": 106,
+      "name": "Africanews French",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_africanews_french",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_59_acn_tv",
+      "number": 107,
+      "name": "ACN TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_acn_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_60_abn_andhra_jyoti",
+      "number": 108,
+      "name": "ABN Andhra Jyoti",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abn_andhra_jyoti",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_61_africanews_english",
+      "number": 109,
+      "name": "Africanews English",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_africanews_english",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_62_al24_news",
+      "number": 110,
+      "name": "AL24 News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al24_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_63_actualidad_360",
+      "number": 111,
+      "name": "Actualidad 360",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_actualidad_360",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jmp2.uk/plu-67517fae5534bb0008187997.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_64_afghanistan_internationa",
+      "number": 112,
+      "name": "Afghanistan International",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_afghanistan_internationa",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://hls.afintl.com/hls/stream.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_65_abc_tv_paraguay",
+      "number": 113,
+      "name": "ABC-TV Paraguay",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_tv_paraguay",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_66_al_ekhbariya",
+      "number": 114,
+      "name": "Al Ekhbariya",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_ekhbariya",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_67_360_news",
+      "number": 115,
+      "name": "360° News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_360_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_68_al_hadath",
+      "number": 116,
+      "name": "Al Hadath",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_hadath",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_69_afrik_info_tv",
+      "number": 117,
+      "name": "Afrik Info TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_afrik_info_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://kali.vdopanel.com:3119/hybrid/play.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_70_al_araby_tv",
+      "number": 118,
+      "name": "Al Araby TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_araby_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_71_al_araby_tv_2",
+      "number": 119,
+      "name": "Al Araby TV 2",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_araby_tv_2",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_72_africa_24_english",
+      "number": 120,
+      "name": "Africa 24 English",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_africa_24_english",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_73_akhon_kolkata",
+      "number": 121,
+      "name": "Akhon Kolkata",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_akhon_kolkata",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_74_al_alam_al_yawm",
+      "number": 122,
+      "name": "Al Alam Al Yawm",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_alam_al_yawm",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_75_al_arabiya_english",
+      "number": 123,
+      "name": "Al Arabiya English",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_arabiya_english",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_76_akd_calcutta_news",
+      "number": 124,
+      "name": "AKD Calcutta News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_akd_calcutta_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.legitpro.co.in/cnnnews/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_77_al_arabiya_programs",
+      "number": 125,
+      "name": "Al Arabiya Programs",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_arabiya_programs",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_78_abc_news_live_1",
+      "number": 126,
+      "name": "ABC News Live 1",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_abc_news_live_1",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_79_al_jazeera_2",
+      "number": 127,
+      "name": "Al Jazeera 2",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_jazeera_2",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_80_adn_40",
+      "number": 128,
+      "name": "ADN 40",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_adn_40",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_81_al_masirah_720p_not_24_7",
+      "number": 129,
+      "name": "Al Masirah (720p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_masirah_720p_not_24_7",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_82_al_jazeera",
+      "number": 130,
+      "name": "Al Jazeera",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_jazeera",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_83_al_jazeera_mubasher",
+      "number": 131,
+      "name": "Al Jazeera Mubasher",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_jazeera_mubasher",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_84_al_masar_tv",
+      "number": 132,
+      "name": "Al Masar TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_masar_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://starmenajo.com/hls/almasar/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_85_al_mayadeen_tv",
+      "number": 133,
+      "name": "Al Mayadeen TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_mayadeen_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_86_al_iraqia_news",
+      "number": 134,
+      "name": "Al Iraqia News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_iraqia_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_87_al_masirah_mubacher_642p",
+      "number": 135,
+      "name": "Al Masirah Mubacher (642p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_masirah_mubacher_642p",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_88_al_yaum_tv",
+      "number": 136,
+      "name": "Al Yaum TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_yaum_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_89_al_jazeera_mubasher_broa",
+      "number": 137,
+      "name": "Al Jazeera Mubasher Broadcast 2",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_jazeera_mubasher_broa",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_90_al_jazeera_mubasher_24",
+      "number": 138,
+      "name": "Al Jazeera Mubasher 24",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_jazeera_mubasher_24",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_91_al_ghad_tv",
+      "number": 139,
+      "name": "Al Ghad TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_ghad_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_92_al_najah_news",
+      "number": 140,
+      "name": "Al Najah News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_najah_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_93_al_manar_576p_not_24_7",
+      "number": 141,
+      "name": "Al-Manar (576p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_manar_576p_not_24_7",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://edge.fastpublish.me/live/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_94_alikhbaria_syria",
+      "number": 142,
+      "name": "Alikhbaria Syria",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_alikhbaria_syria",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://185.9.2.18/chid_423/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_95_africa_24_sport",
+      "number": 143,
+      "name": "Africa 24 Sport",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_africa_24_sport",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_96_alarabiya",
+      "number": 144,
+      "name": "Alarabiya",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_alarabiya",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_97_alalam_news_channel_syri",
+      "number": 145,
+      "name": "Alalam News Channel Syria",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_alalam_news_channel_syri",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://live2.alalam.ir/alalam.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_98_africa_24",
+      "number": 146,
+      "name": "Africa 24",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_africa_24",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_99_america_s_voice",
+      "number": 147,
+      "name": "America's Voice",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_america_s_voice",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://content.uplynk.com/channel/26bd482ffe364a1282bc3df28bd3c21f.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_100_al_sharqiya_news",
+      "number": 148,
+      "name": "Al Sharqiya News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_al_sharqiya_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://indexforce.com/newshighres/mystream/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_101_alwifak_news_tv",
+      "number": 149,
+      "name": "ALWifak News TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_alwifak_news_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://alwifaklive.info:1935/live/myStream/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_102_acento_tv",
+      "number": 150,
+      "name": "Acento TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_acento_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://acentotv01.streamprolive.com/hls/live.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_103_almahriah_tv",
+      "number": 151,
+      "name": "Almahriah TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_almahriah_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://starmenajo.com/hls/almahriah/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_104_anjali_tv",
+      "number": 152,
+      "name": "Anjali TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_anjali_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_105_america_s_voice_news",
+      "number": 153,
+      "name": "America's Voice News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_america_s_voice_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jmp2.uk/plu-5e1f7da4bc7d740009831259.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_106_apn",
+      "number": 154,
+      "name": "APN",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_apn",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_107_argus_news",
+      "number": 155,
+      "name": "Argus News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_argus_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_108_arirang_tv",
+      "number": 156,
+      "name": "Arirang TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_arirang_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_109_alhaqeqa_aldawlia_1080p_",
+      "number": 157,
+      "name": "Alhaqeqa Aldawlia (1080p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_alhaqeqa_aldawlia_1080p_",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ghaasiflu.online/alhqeqa/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_110_aleph_news",
+      "number": 158,
+      "name": "Aleph News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_aleph_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream-aleph.m.ro/Aleph/ngrp:Alephnewsmain.stream_all/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_111_amx_noticias_720p_not_24",
+      "number": 159,
+      "name": "AMX Noticias (720p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_amx_noticias_720p_not_24",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_112_ananda_barta",
+      "number": 160,
+      "name": "Ananda Barta",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_ananda_barta",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://account19.livebox.co.in/Anandabarta2hls/live.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_113_antena_3_cnn_hd",
+      "number": 161,
+      "name": "Antena 3 CNN HD",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_antena_3_cnn_hd",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live77cdn2.antenaplay.ro/live2_aws4_sdi02/live2_aws4_sdi02_5000k.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_114_arirang_un",
+      "number": 162,
+      "name": "Arirang UN",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_arirang_un",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_115_adn_tv",
+      "number": 163,
+      "name": "ADN TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_adn_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_116_antena_3_cnn",
+      "number": 164,
+      "name": "Antena 3 CNN",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_antena_3_cnn",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live3vox.antenaplay.ro/a3free/a3free.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_117_antena_3_constanta",
+      "number": 165,
+      "name": "Antena 3 Constanta",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_antena_3_constanta",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://streaming.eforie.city/memfs/7223115a-4f22-4e2c-86f5-354552acab7f.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_118_asharq_news",
+      "number": 166,
+      "name": "Asharq News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_asharq_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live-news.asharq.com/asharq.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_119_antena_3_suceava",
+      "number": 167,
+      "name": "Antena 3 Suceava",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_antena_3_suceava",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://livestream.a3sv.ro/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_120_antik_info_tv",
+      "number": 168,
+      "name": "Antik Info TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_antik_info_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_121_altaghier_tv",
+      "number": 169,
+      "name": "Altaghier TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_altaghier_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_122_asharq_radio",
+      "number": 170,
+      "name": "Asharq Radio",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_asharq_radio",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_123_anb_news",
+      "number": 171,
+      "name": "ANB News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_anb_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.ottlive.co.in/anb/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_124_alert_tv_576p_not_24_7",
+      "number": 172,
+      "name": "Alert TV (576p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_alert_tv_576p_not_24_7",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_125_amu_tv",
+      "number": 173,
+      "name": "Amu TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_amu_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jmc-live.ercdn.net/amutv/amutv.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_126_assam_talks",
+      "number": 174,
+      "name": "Assam Talks",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_assam_talks",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn.pishow.tv/ott/live/258/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_127_asianet_suvarna_news",
+      "number": 175,
+      "name": "Asianet Suvarna News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_asianet_suvarna_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_128_bansal_news",
+      "number": 176,
+      "name": "Bansal News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bansal_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_129_awaaz_india_tv_720p_not_",
+      "number": 177,
+      "name": "Awaaz India TV (720p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_awaaz_india_tv_720p_not_",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_130_atv",
+      "number": 178,
+      "name": "ATV+",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_atv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://45.171.108.253:8888/ATV/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_131_balafon_tv_geo_blocked",
+      "number": 179,
+      "name": "Balafon TV [Geo-blocked]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_balafon_tv_geo_blocked",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://broadcasting-channels.com:9044/hls/test.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_132_bangla_jago",
+      "number": 180,
+      "name": "Bangla Jago",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bangla_jago",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_133_astra_tv",
+      "number": 181,
+      "name": "Astra TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_astra_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://server.gointernet.gr/live/livestream.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_134_army_tv",
+      "number": 182,
+      "name": "Army TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_army_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_135_anshun_comprehensive_new",
+      "number": 183,
+      "name": "Anshun Comprehensive News Channel",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_anshun_comprehensive_new",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://hplayer1.juyun.tv/camera/154379194.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_136_astrahan_24",
+      "number": 184,
+      "name": "Astrahan 24",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_astrahan_24",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_137_atlantico_television",
+      "number": 185,
+      "name": "Atlantico Television",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_atlantico_television",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.atlanticotelevision.com/hls/hi/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_138_as_tv_turkiye",
+      "number": 186,
+      "name": "AS TV (Turkiye)",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_as_tv_turkiye",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_139_b1",
+      "number": 187,
+      "name": "B1",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_b1",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://hls02ns.antenaplay.ro/hls/b1-tv-hd/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_140_asian_news",
+      "number": 188,
+      "name": "Asian News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_asian_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.ottlive.co.in/asiannews/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_141_bbc_arabic",
+      "number": 189,
+      "name": "BBC Arabic",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bbc_arabic",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_arabic_tv/pc_hd_abr_v2.mpd",
+          "format": "dash"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_142_berita_rtm",
+      "number": 190,
+      "name": "Berita RTM",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_berita_rtm",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_143_bbc_news_africa",
+      "number": 191,
+      "name": "BBC News Africa",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bbc_news_africa",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd",
+          "format": "dash"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_144_bbc_news_south_asia",
+      "number": 192,
+      "name": "BBC News South Asia",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bbc_news_south_asia",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_145_bbc_news_north_america",
+      "number": 193,
+      "name": "BBC News North America",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bbc_news_north_america",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_146_apostrophe_tv",
+      "number": 194,
+      "name": "Apostrophe TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_apostrophe_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ext.cdn.nashnet.tv/228.0.2.165/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_147_atacama_noticias_720p_no",
+      "number": 195,
+      "name": "Atacama Noticias (720p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_atacama_noticias_720p_no",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://v2.tustreaming.cl/atacamanoticias/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_148_bbc_persian",
+      "number": 196,
+      "name": "BBC Persian",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bbc_persian",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://vs-cmaf-pushb-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_persian_tv/hevc_iptv_mse_v0.mpd",
+          "format": "dash"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_149_aratu_on",
+      "number": 197,
+      "name": "Aratu On",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_aratu_on",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_150_bharat24",
+      "number": 198,
+      "name": "Bharat24",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bharat24",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2774c390ad884e06a7b0257c8489e23d/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_151_bfm2",
+      "number": 199,
+      "name": "BFM2",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bfm2",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_152_benin_web_tv",
+      "number": 200,
+      "name": "Benin Web TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_benin_web_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://stream.beninwebtv.bj/2/live/stream.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_153_bek_news",
+      "number": 201,
+      "name": "BEK News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bek_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEeast.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_154_belarus_24",
+      "number": 202,
+      "name": "Belarus-24",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_belarus_24",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "http://ott-7.sevstar.net/belarus24/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_155_belarus_24_hd",
+      "number": 203,
+      "name": "Belarus-24 HD",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_belarus_24_hd",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_156_bilyonaryo_news_channel_",
+      "number": 204,
+      "name": "Bilyonaryo News Channel (1080p) [Geo-blocked]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bilyonaryo_news_channel_",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_157_bfm_tv",
+      "number": 205,
+      "name": "BFM TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bfm_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_158_bn_channel",
+      "number": 206,
+      "name": "BN Channel",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bn_channel",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://flv.intechmedia.net/live/ch112.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_159_bharat_atoz",
+      "number": 207,
+      "name": "Bharat AtoZ",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bharat_atoz",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://live.ekamraott.com/4tv/bharata2z/index.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_160_bt_tv",
+      "number": 208,
+      "name": "BT TV",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bt_tv",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://feeds.intoday.in/bttv/itgd.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_161_blaze_live",
+      "number": 209,
+      "name": "Blaze Live",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_blaze_live",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jmp2.uk/plu-5e46fba0c43b0d00096e5ac1.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_162_bm_c_news",
+      "number": 210,
+      "name": "BM&C News",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bm_c_news",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_163_btv_indonesia",
+      "number": 211,
+      "name": "BTV (Indonesia)",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_btv_indonesia",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_164_brian_tv_720p_not_24_7",
+      "number": 212,
+      "name": "Brian TV (720p) [Not 24/7]",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_brian_tv_720p_not_24_7",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://livefta.malimarcdn.com/ftaedge00/briantv.sdp/playlist.m3u8",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    },
+    {
+      "id": "intl_165_bfm_cote_d_azur",
+      "number": 213,
+      "name": "BFM Cote d'Azur",
+      "category": "internasional",
+      "groupTitle": "Berita Dunia",
+      "logoKey": "intl_bfm_cote_d_azur",
+      "isFixedTop10": false,
+      "isAdult": false,
+      "sources": [
+        {
+          "url": "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?end=END&start=LIVE",
+          "format": "hls"
+        }
+      ],
+      "status": "GREY",
+      "activeServerIdx": 0
+    }
+  ],
+  "adultVaultChannels": []
+}
